@@ -1,0 +1,686 @@
+/* ==========================================================================
+   SKIP NOT AD STUDIOS — BOOTCAMP LANDING & 3-STEP BOOKING ENGINE
+   Matches corporate main.css tokens (#07080b + #e50914). Zero Tailwind.
+   ========================================================================== */
+
+.bc-main {
+  padding-top: var(--nav-height);
+}
+
+/* Sticky Mini Mobile Bar */
+.bc-hero {
+  position: relative;
+  padding: 4.5rem 0 4rem;
+  border-bottom: 1px solid var(--border-subtle);
+  background:
+    radial-gradient(circle at 82% 18%, rgba(229, 9, 20, 0.14), transparent 44%),
+    radial-gradient(circle at 12% 75%, rgba(229, 9, 20, 0.06), transparent 40%),
+    var(--bg-primary);
+}
+
+.bc-hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.9fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.bc-hero-title {
+  font-size: clamp(2.15rem, 4.1vw, 3.35rem);
+  line-height: 1.1;
+  margin: 1.1rem 0 1.25rem;
+}
+
+.bc-hero-sub {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  max-width: 590px;
+  margin-bottom: 1.75rem;
+}
+
+.bc-hero-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.bc-stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.bc-stat-val {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--text-highlight);
+}
+
+.bc-stat-lbl {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* Live Seat Monitor Card */
+.bc-seat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  position: relative;
+  overflow: hidden;
+}
+
+.bc-seat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--brand-red), #ff4d57, var(--brand-red));
+}
+
+.bc-seat-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.bc-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: var(--color-success-bg);
+  color: var(--color-success);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.bc-status-pill.waitlist {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+  border-color: rgba(245, 158, 11, 0.4);
+}
+
+.bc-seat-meter-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.6rem;
+}
+
+.bc-seat-count-big {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-highlight);
+}
+
+.bc-seat-progress-track {
+  width: 100%;
+  height: 10px;
+  background: var(--bg-secondary);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 1.5rem;
+}
+
+.bc-seat-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #10b981, #e50914);
+  border-radius: 999px;
+  transition: width 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bc-schedule-box {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.bc-schedule-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.88rem;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 0.65rem;
+}
+
+.bc-schedule-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.bc-schedule-key {
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.bc-schedule-val {
+  color: var(--text-highlight);
+  font-weight: 600;
+  text-align: right;
+}
+
+.bc-schedule-val.waitlist-text {
+  color: var(--color-warning);
+}
+
+/* Curriculum Section ("Light-ah what they will learn") */
+.bc-curriculum-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.bc-module-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.85rem;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.bc-module-card:hover {
+  border-color: rgba(229, 9, 20, 0.45);
+  transform: translateY(-3px);
+}
+
+.bc-module-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bc-module-num {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--brand-red);
+  letter-spacing: 0.08em;
+}
+
+.bc-module-tag {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-sm);
+}
+
+.bc-module-points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-top: 0.25rem;
+}
+
+.bc-module-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.bc-module-points li svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--brand-red);
+}
+
+.bc-audience-bar {
+  margin-top: 2rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.bc-audience-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+/* 3-Step Registration & Booking Engine */
+.bc-engine-shell {
+  background: var(--bg-card);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-xl);
+  padding: 2.5rem;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+}
+
+.bc-stepper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 2.25rem;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.bc-step-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  opacity: 0.58;
+  transition: all var(--transition-fast);
+}
+
+.bc-step-pill.active {
+  opacity: 1;
+  border-color: var(--brand-red);
+  background: rgba(229, 9, 20, 0.08);
+}
+
+.bc-step-pill.completed {
+  opacity: 1;
+  border-color: rgba(16, 185, 129, 0.45);
+  background: rgba(16, 185, 129, 0.07);
+}
+
+.bc-step-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  background: var(--bg-surface);
+  color: var(--text-highlight);
+  border: 1px solid var(--border-medium);
+}
+
+.bc-step-pill.active .bc-step-circle {
+  background: var(--brand-red);
+  border-color: var(--brand-red);
+}
+
+.bc-step-pill.completed .bc-step-circle {
+  background: var(--color-success);
+  border-color: var(--color-success);
+  color: #07080b;
+}
+
+.bc-step-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.bc-step-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.bc-step-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-highlight);
+}
+
+/* Form Layout inside Step 1 */
+.bc-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.bc-form-grid .full-span {
+  grid-column: 1 / -1;
+}
+
+.bc-sheet-sync-note {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0.9rem 1.15rem;
+  background: var(--bg-secondary);
+  border: 1px dashed var(--border-medium);
+  border-radius: var(--radius-md);
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.25rem;
+}
+
+.bc-error-banner {
+  display: none;
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--radius-md);
+  background: rgba(229, 9, 20, 0.12);
+  border: 1px solid rgba(229, 9, 20, 0.45);
+  color: #fca5a5;
+  font-size: 0.875rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Step 2: Booking & Payment Grid */
+.bc-booking-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.bc-booking-box {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+}
+
+.bc-student-id-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  background: rgba(229, 9, 20, 0.12);
+  border: 1px solid rgba(229, 9, 20, 0.4);
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.bc-payment-card {
+  background: #0d111a;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+}
+
+.bc-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.92rem;
+}
+
+.bc-price-row.total {
+  border-bottom: none;
+  padding-top: 1rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.bc-gateway-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.bc-gateway-pill {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  padding: 0.28rem 0.65rem;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+.bc-waitlist-alert {
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  border-radius: var(--radius-md);
+  padding: 1.15rem;
+  color: #fde68a;
+  font-size: 0.9rem;
+  margin-bottom: 1.25rem;
+  line-height: 1.55;
+}
+
+/* Step 3: Official Pass & Printable Tax Invoice / Bill */
+.bc-pass-container {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.bc-invoice-paper {
+  background: #0b0e15;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.bc-invoice-header {
+  background: #07090e;
+  padding: 1.5rem 1.75rem;
+  border-bottom: 2px solid var(--brand-red);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.bc-invoice-body {
+  padding: 1.75rem;
+}
+
+.bc-invoice-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.bc-inv-field-lbl {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  display: block;
+}
+
+.bc-inv-field-val {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.bc-dispatch-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.bc-dispatch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+}
+
+.bc-dispatch-tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.bc-dispatch-tag.pending {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+
+/* Modal for Pass Lookup */
+.bc-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(3, 5, 10, 0.82);
+  backdrop-filter: blur(8px);
+  z-index: 2500;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.bc-modal-backdrop.open {
+  display: flex;
+}
+
+.bc-modal-card {
+  width: 100%;
+  max-width: 480px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .bc-hero-grid,
+  .bc-curriculum-grid,
+  .bc-booking-grid,
+  .bc-pass-container {
+    grid-template-columns: 1fr;
+  }
+
+  .bc-stepper {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .bc-hero {
+    padding: 3rem 0 2.5rem;
+  }
+
+  .bc-hero-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .bc-form-grid,
+  .bc-invoice-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bc-engine-shell {
+    padding: 1.35rem;
+  }
+}
+
+/* Print Official Bill / Tax Invoice Styling */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  header.site-header,
+  footer.site-footer,
+  .bc-hero,
+  #curriculum,
+  .bc-stepper,
+  .bc-dispatch-card,
+  .no-print {
+    display: none !important;
+  }
+
+  .bc-main,
+  .section,
+  .container,
+  .bc-engine-shell {
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+  }
+
+  .bc-pass-container {
+    display: block !important;
+  }
+
+  .bc-invoice-paper {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: 1px solid #cbd5e1 !important;
+  }
+
+  .bc-invoice-header {
+    background: #f8fafc !important;
+    color: #0f172a !important;
+  }
+
+  .bc-inv-field-val,
+  .bc-invoice-paper h2,
+  .bc-invoice-paper h3,
+  .bc-invoice-paper strong,
+  .bc-price-row,
+  .bc-price-row.total {
+    color: #0f172a !important;
+  }
+
+  .bc-inv-field-lbl {
+    color: #475569 !important;
+  }
+}

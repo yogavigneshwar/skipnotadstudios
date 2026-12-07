@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Digital Marketing &amp; Meta Ads Bootcamp (20 Seats Only) | Skip Not Ad Studios</title>
+  <meta name="description" content="Join Skip Not Ad Studios' hands-on Digital Marketing & Performance Meta Ads Bootcamp in Chennai. Strictly limited to 20 seats per batch. Learn ad scripting, CBO scaling, funnels, and WhatsApp automation." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://skipnotadstudios.com/bootcamp" />
+
+  <!-- OpenGraph Metadata (Meta Ad Preview Optimization) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Digital Marketing Bootcamp — 20 Seats Only | Skip Not Ad Studios" />
+  <meta property="og:description" content="Learn real Meta Performance Ads, 3-second ad hooks, landing funnels, and WhatsApp automation with Skip Not Ad Studios Chennai." />
+  <meta property="og:image" content="assets/logo.jpg?v=2" />
+  <meta property="og:url" content="https://skipnotadstudios.com/bootcamp" />
+
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg?v=2" />
+
+  <!-- Corporate Design System (Zero Tailwind) -->
+  <link rel="stylesheet" href="css/main.css?v=2" />
+  <link rel="stylesheet" href="css/bootcamp.css?v=1" />
+
+  <!-- Supabase JS Client & Razorpay Checkout SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+
+  <!-- Corporate Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="/" class="brand-identity">
+        <img src="assets/logo.jpg?v=2" alt="Skip Not Ad Studios Logo" class="brand-logo-img" />
+        <div class="brand-text">
+          <span class="brand-name">SKIP NOT AD</span>
+          <span class="brand-tagline">STUDIOS • BOOTCAMP</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#curriculum" class="nav-link">What You'll Learn</a></li>
+        <li><a href="#register" class="nav-link">Reserve Seat</a></li>
+        <li><a href="/" class="nav-link">Agency Home</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-portal" id="btn-open-lookup">
+          Find My Pass / Bill
+        </button>
+        <a href="#register" class="btn btn-primary" style="font-size: 0.85rem; padding: 0.55rem 1.15rem;" id="nav-cta-btn">
+          Register Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="bc-main">
+
+    <!-- HERO + LIVE 20-SEAT MONITOR -->
+    <section class="bc-hero">
+      <div class="container bc-hero-grid">
+        <div>
+          <div class="badge-label red">
+            <span class="badge-dot"></span>
+            COHORT 01 • CHENNAI • STRICTLY 20 SEATS ONLY
+          </div>
+
+          <h1 class="bc-hero-title">
+            Master Digital Marketing &amp; Ads <span class="highlight-red">People Never Skip.</span>
+          </h1>
+
+          <p class="bc-hero-sub">
+            Skip generic theory slides. Learn exact agency frameworks used by Skip Not Ad Studios to run high-ROAS Meta Ads, write 3-second scroll-stopping hooks, build lead funnels, and automate WhatsApp conversions.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#register" class="btn btn-primary" id="hero-register-cta">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
+              Apply for Seat (20 Max)
+            </a>
+            <a href="#curriculum" class="btn btn-secondary">
+              View What You Will Learn
+            </a>
+          </div>
+
+          <div class="bc-hero-highlights">
+            <div class="bc-stat-item">
+              <span class="bc-stat-val">20 <span class="red-accent">Max</span></span>
+              <span class="bc-stat-lbl">Intimate Cohort Cap (+ Auto Queue)</span>
+            </div>
+            <div class="bc-stat-item">
+              <span class="bc-stat-val">100% <span class="red-accent">Live</span></span>
+              <span class="bc-stat-lbl">Real Meta Ad Accounts &amp; Audits</span>
+            </div>
+            <div class="bc-stat-item">
+              <span class="bc-stat-val">ID + <span class="red-accent">Bill</span></span>
+              <span class="bc-stat-lbl">Instant WhatsApp &amp; Email Pass</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Real-Time Seat & Schedule Card -->
+        <aside class="bc-seat-card" aria-label="Live Seat Availability">
+          <div class="bc-seat-card-header">
+            <span style="font-family: var(--font-mono); font-size: 0.75rem; color: #94a3b8; text-transform: uppercase;">Live Cohort Capacity</span>
+            <span class="bc-status-pill" id="hero-seat-badge">
+              <span class="badge-dot" style="background: currentColor;"></span>
+              Checking Seats...
+            </span>
+          </div>
+
+          <div class="bc-seat-meter-row">
+            <div>
+              <div class="bc-seat-count-big" id="hero-seats-remaining">-- / 20</div>
+              <div style="font-size: 0.82rem; color: #94a3b8;" id="hero-seat-subtext">Seats available for Batch 01</div>
+            </div>
+            <div style="text-align: right;">
+              <div style="font-family: var(--font-mono); font-size: 0.72rem; color: #94a3b8;">BOOTCAMP FEE</div>
+              <div style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; color: #ffffff;" id="hero-fee-display">₹1,499</div>
+            </div>
+          </div>
+
+          <div class="bc-seat-progress-track">
+            <div class="bc-seat-progress-fill" id="hero-seat-progress"></div>
+          </div>
+
+          <div class="bc-schedule-box">
+            <div class="bc-schedule-row">
+              <span class="bc-schedule-key">Bootcamp Date</span>
+              <span class="bc-schedule-val" id="hero-batch-date">Saturday, 19 December 2026</span>
+            </div>
+            <div class="bc-schedule-row">
+              <span class="bc-schedule-key">Session Timing</span>
+              <span class="bc-schedule-val" id="hero-batch-time">10:00 AM – 04:00 PM IST</span>
+            </div>
+            <div class="bc-schedule-row">
+              <span class="bc-schedule-key">Format / Location</span>
+              <span class="bc-schedule-val" id="hero-batch-venue">Chennai Studio + Online Hybrid</span>
+            </div>
+            <div class="bc-schedule-row">
+              <span class="bc-schedule-key">Overflow Policy</span>
+              <span class="bc-schedule-val" style="color: #94a3b8;">After 20 seats: Priority Queue</span>
+            </div>
+          </div>
+
+          <a href="#register" class="btn btn-primary" style="width: 100%; padding: 0.9rem;" id="card-register-cta">
+            Start Registration &amp; Claim Student ID
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- WHAT YOU WILL LEARN (CONCISE CURRICULUM) -->
+    <section class="section" id="curriculum" style="background: var(--bg-secondary); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 2.75rem;">
+          <span class="badge-label red">Focused Practical Curriculum</span>
+          <h2 class="section-title">What You Will Learn in This Bootcamp</h2>
+          <p class="section-subtitle">
+            Crisp, battle-tested marketing workflows — designed so you walk out ready to launch, measure, and scale real campaigns.
+          </p>
+        </div>
+
+        <div class="bc-curriculum-grid">
+          <div class="bc-module-card">
+            <div class="bc-module-top">
+              <span class="bc-module-num">MODULE 01</span>
+              <span class="bc-module-tag">Paid Acquisition</span>
+            </div>
+            <h3 style="font-size: 1.2rem;">Meta Ads Architecture &amp; Scaling</h3>
+            <p style="font-size: 0.88rem;">Stop boosting posts blindly. Build proper lead-gen &amp; conversion campaigns inside Meta Ads Manager.</p>
+            <ul class="bc-module-points">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>CBO vs ABO campaign structure &amp; budget splits</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>Meta Pixel setup, event tracking &amp; retargeting</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>Audience testing &amp; scaling winners without ad fatigue</li>
+            </ul>
+          </div>
+
+          <div class="bc-module-card">
+            <div class="bc-module-top">
+              <span class="bc-module-num">MODULE 02</span>
+              <span class="bc-module-tag">Ad Creative</span>
+            </div>
+            <h3 style="font-size: 1.2rem;">3-Second Hooks &amp; Reel Scripting</h3>
+            <p style="font-size: 0.88rem;">Craft visual hooks and storyboards that earn attention instead of getting skipped in the feed.</p>
+            <ul class="bc-module-points">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>Hook-Retain-CTA framework for Instagram Reels</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>High-converting ad copy &amp; offer positioning</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>Creative angle testing (problem, proof, transformation)</li>
+            </ul>
+          </div>
+
+          <div class="bc-module-card">
+            <div class="bc-module-top">
+              <span class="bc-module-num">MODULE 03</span>
+              <span class="bc-module-tag">Conversion Engine</span>
+            </div>
+            <h3 style="font-size: 1.2rem;">Landing Funnels &amp; WhatsApp Flows</h3>
+            <p style="font-size: 0.88rem;">Connect Meta Ad clicks directly to high-intent registration pages, Sheets, and instant WhatsApp follow-ups.</p>
+            <ul class="bc-module-points">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>Anatomy of a fast mobile-first ad landing page</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>UTM tracking &amp; capturing leads into Google Sheets</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>Automated WhatsApp &amp; Email booking sequences</li>
+            </ul>
+          </div>
+
+          <div class="bc-module-card">
+            <div class="bc-module-top">
+              <span class="bc-module-num">MODULE 04</span>
+              <span class="bc-module-tag">Metrics &amp; Case Studies</span>
+            </div>
+            <h3 style="font-size: 1.2rem;">Metrics, ROAS &amp; Live Account Audit</h3>
+            <p style="font-size: 0.88rem;">Learn how real brands read data daily and troubleshoot underperforming ad sets with confidence.</p>
+            <ul class="bc-module-points">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>Decoding CPM, CTR, CPC, CPL &amp; ROAS benchmarks</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>Real Chennai client case studies &amp; ad breakdowns</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>Verified Digital Bootcamp Certificate &amp; Q&amp;A</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bc-audience-bar">
+          <div style="font-weight: 700; color: #ffffff; font-size: 0.95rem;">
+            Ideal For:
+          </div>
+          <div class="bc-audience-tags">
+            <span class="niche-tag">Founders &amp; Brand Owners</span>
+            <span class="niche-tag">Aspiring Performance Marketers</span>
+            <span class="niche-tag">College Students &amp; Freshers</span>
+            <span class="niche-tag">Content Creators &amp; Freelancers</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-STEP REGISTRATION, BOOKING & CONFIRMATION ENGINE -->
+    <section class="section" id="register">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 2.5rem;">
+          <span class="badge-label red">Enrollment Portal • Max 20 Seats</span>
+          <h2 class="section-title">Complete Application to Unlock Booking</h2>
+          <p class="section-subtitle">
+            Step 1 records your student profile into our Bootcamp Sheet and assigns your Student ID. Step 2 unlocks seat booking &amp; instant WhatsApp/Email confirmation.
+          </p>
+        </div>
+
+        <div class="bc-engine-shell">
+
+          <!-- 3-Step Visual Stepper -->
+          <div class="bc-stepper">
+            <div class="bc-step-pill active" id="stepper-1">
+              <span class="bc-step-circle">01</span>
+              <div class="bc-step-meta">
+                <span class="bc-step-kicker">Step One</span>
+                <span class="bc-step-title">Student Form &amp; Sheet Sync</span>
+              </div>
+            </div>
+            <div class="bc-step-pill" id="stepper-2">
+              <span class="bc-step-circle">02</span>
+              <div class="bc-step-meta">
+                <span class="bc-step-kicker">Step Two</span>
+                <span class="bc-step-title" id="stepper-2-title">Booking &amp; Payment</span>
+              </div>
+            </div>
+            <div class="bc-step-pill" id="stepper-3">
+              <span class="bc-step-circle">03</span>
+              <div class="bc-step-meta">
+                <span class="bc-step-kicker">Step Three</span>
+                <span class="bc-step-title">Student ID &amp; Official Bill</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bc-error-banner" id="bc-error-banner"></div>
+
+          <!-- ===============================================================
+               STEP 1 VIEW: STUDENT REGISTRATION & GOOGLE SHEET FORM
+               =============================================================== -->
+          <div id="bc-step-1-view">
+            <div class="bc-sheet-sync-note">
+              <span>
+                <strong style="color: #ffffff;">Live Seat Tracker:</strong>
+                <span id="form-seat-status-text">Checking batch availability (20 seats max)...</span>
+              </span>
+              <span style="font-family: var(--font-mono); font-size: 0.75rem; color: #94a3b8;" id="form-utm-tag">
+                Source: Direct
+              </span>
+            </div>
+
+            <form id="bc-step1-form">
+              <div class="bc-form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="bc-name">Full Name *</label>
+                  <input type="text" class="form-input" id="bc-name" required placeholder="e.g. Karthik Subramanian" />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="bc-email">Email Address (for Bill &amp; Pass) *</label>
+                  <input type="email" class="form-input" id="bc-email" required placeholder="e.g. karthik@gmail.com" />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="bc-phone">WhatsApp Mobile Number *</label>
+                  <input type="tel" class="form-input" id="bc-phone" required placeholder="e.g. 9840123456" />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="bc-city">City / Area *</label>
+                  <input type="text" class="form-input" id="bc-city" required placeholder="e.g. Anna Nagar, Chennai" />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="bc-role">Current Role / Background *</label>
+                  <select class="form-select" id="bc-role" required>
+                    <option value="">Select your current profile...</option>
+                    <option value="Business Owner / Founder">Business Owner / Founder</option>
+                    <option value="College Student / Fresher">College Student / Fresher</option>
+                    <option value="Working Professional">Working Professional</option>
+                    <option value="Freelancer / Creator">Freelancer / Content Creator</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="bc-org">Company / College Name</label>
+                  <input type="text" class="form-input" id="bc-org" placeholder="e.g. Anna University or Brand Name" />
+                </div>
+
+                <div class="form-group full-span">
+                  <label class="form-label" for="bc-goal">What do you want to achieve from this Bootcamp?</label>
+                  <textarea class="form-textarea" id="bc-goal" style="min-height: 75px;" placeholder="e.g. Learn Meta Ads to scale my business leads or start a performance marketing career..."></textarea>
+                </div>
+              </div>
+
+              <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-top: 0.75rem;">
+                <span style="font-size: 0.8rem; color: #94a3b8;">
+                  Your details sync directly to our Student Sheet and unlock the Booking Page immediately.
+                </span>
+                <button type="submit" class="btn btn-primary" id="btn-step1-submit" style="padding: 0.95rem 2rem; font-size: 0.98rem;">
+                  Submit &amp; Proceed to Booking Page
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- ===============================================================
+               STEP 2 VIEW: BOOKING PAGE & PAYMENT GATEWAY (OR QUEUE CONFIRMATION)
+               =============================================================== -->
+          <div id="bc-step-2-view" style="display: none;">
+            <div class="bc-booking-grid">
+
+              <!-- Left: Student Profile & Batch Schedule -->
+              <div class="bc-booking-box">
+                <div style="font-family: var(--font-mono); font-size: 0.75rem; color: #94a3b8; text-transform: uppercase;">
+                  Step 1 Verified • Student Application Logged
+                </div>
+
+                <div class="bc-student-id-chip">
+                  <span>STUDENT ID:</span>
+                  <span id="booking-student-id">SNAS-BC-001</span>
+                </div>
+
+                <div id="booking-waitlist-alert" class="bc-waitlist-alert" style="display: none;">
+                  <strong>Batch 01 (20 / 20 Seats) Is Currently Full.</strong><br />
+                  You are being added to our <strong>Priority Queue (<span id="booking-queue-pos">Queue #1</span>)</strong>.
+                  <br /><strong>Your bootcamp date and time will be sent to you soon</strong> via WhatsApp &amp; Email as soon as a seat opens or the next cohort date locks.
+                </div>
+
+                <div class="bc-schedule-box" style="margin-bottom: 1.25rem;">
+                  <div class="bc-schedule-row">
+                    <span class="bc-schedule-key">Applicant Name</span>
+                    <span class="bc-schedule-val" id="booking-name">--</span>
+                  </div>
+                  <div class="bc-schedule-row">
+                    <span class="bc-schedule-key">Email</span>
+                    <span class="bc-schedule-val" id="booking-email">--</span>
+                  </div>
+                  <div class="bc-schedule-row">
+                    <span class="bc-schedule-key">WhatsApp Number</span>
+                    <span class="bc-schedule-val" id="booking-phone">--</span>
+                  </div>
+                  <div class="bc-schedule-row">
+                    <span class="bc-schedule-key">Bootcamp Date</span>
+                    <span class="bc-schedule-val" id="booking-date">--</span>
+                  </div>
+                  <div class="bc-schedule-row">
+                    <span class="bc-schedule-key">Bootcamp Timing</span>
+                    <span class="bc-schedule-val" id="booking-time">--</span>
+                  </div>
+                </div>
+
+                <button type="button" class="btn btn-secondary" id="btn-back-step1" style="font-size: 0.85rem; padding: 0.6rem 1.1rem;">
+                  Edit Student Details
+                </button>
+              </div>
+
+              <!-- Right: Payment Gateway Checkout (or Free Priority Queue) -->
+              <div class="bc-payment-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                  <h3 style="font-size: 1.25rem;" id="payment-card-heading">Complete Seat Booking</h3>
+                  <span class="bc-status-pill" id="payment-seat-pill">Seat Available</span>
+                </div>
+
+                <div id="payment-active-breakdown">
+                  <div class="bc-price-row">
+                    <span style="color: var(--text-secondary);">Bootcamp Training Pass (1 Seat of 20)</span>
+                    <span style="color: #ffffff; font-weight: 600;" id="pay-base-fee">₹1,499</span>
+                  </div>
+                  <div class="bc-price-row">
+                    <span style="color: var(--text-secondary);">Student ID, Workbook &amp; Certificate</span>
+                    <span style="color: #10b981; font-weight: 600;">Included</span>
+                  </div>
+                  <div class="bc-price-row total">
+                    <span>Total Payable</span>
+                    <span id="pay-total-fee">₹1,499</span>
+                  </div>
+
+                  <div class="bc-gateway-badges">
+                    <span class="bc-gateway-pill">UPI / GPay / PhonePe</span>
+                    <span class="bc-gateway-pill">Cards</span>
+                    <span class="bc-gateway-pill">NetBanking</span>
+                    <span class="bc-gateway-pill">256-Bit SSL</span>
+                  </div>
+
+                  <button type="button" class="btn btn-primary" id="btn-pay-now" style="width: 100%; padding: 1rem; font-size: 1rem;">
+                    Pay &amp; Confirm Seat Now
+                  </button>
+
+                  <p id="gateway-mode-note" style="font-size: 0.78rem; color: #94a3b8; margin-top: 0.85rem; text-align: center;">
+                    Instant Student ID Pass, Official Bill &amp; WhatsApp + Email confirmation generated right after payment.
+                  </p>
+                </div>
+
+                <div id="payment-waitlist-panel" style="display: none;">
+                  <div class="bc-price-row">
+                    <span style="color: var(--text-secondary);">Priority Queue Reservation Fee</span>
+                    <span style="color: #10b981; font-weight: 700;">₹0 (Free Queue)</span>
+                  </div>
+                  <div class="bc-price-row total">
+                    <span>Schedule Notification</span>
+                    <span style="color: var(--color-warning); font-size: 0.9rem; text-align: right;">Sent Soon via WhatsApp &amp; Email</span>
+                  </div>
+
+                  <button type="button" class="btn btn-primary" id="btn-confirm-waitlist" style="width: 100%; padding: 1rem; font-size: 1rem; margin-top: 1.25rem;">
+                    Confirm Priority Queue Entry
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- ===============================================================
+               STEP 3 VIEW: OFFICIAL CONFIRMATION PASS, BILL & WHATSAPP/EMAIL
+               =============================================================== -->
+          <div id="bc-step-3-view" style="display: none;">
+            <div class="bc-pass-container">
+
+              <!-- Printable Official Invoice & Student Pass -->
+              <div class="bc-invoice-paper" id="official-invoice-card">
+                <div class="bc-invoice-header">
+                  <div>
+                    <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--brand-red); font-weight: 700; text-transform: uppercase;">
+                      Skip Not Ad Studios • Chennai
+                    </div>
+                    <h2 style="font-size: 1.35rem; margin-top: 0.25rem;" id="pass-heading">
+                      Bootcamp Confirmation &amp; Official Bill
+                    </h2>
+                    <div style="font-size: 0.8rem; color: #94a3b8;" id="pass-batch-label">Cohort 01</div>
+                  </div>
+                  <span class="bc-status-pill" id="pass-status-pill">CONFIRMED</span>
+                </div>
+
+                <div class="bc-invoice-body">
+                  <div class="bc-invoice-grid">
+                    <div>
+                      <span class="bc-inv-field-lbl">Student ID</span>
+                      <span class="bc-inv-field-val" style="font-family: var(--font-mono); font-size: 1.1rem; color: #e50914;" id="pass-student-id">--</span>
+                    </div>
+                    <div>
+                      <span class="bc-inv-field-lbl">Invoice / Reference No.</span>
+                      <span class="bc-inv-field-val" style="font-family: var(--font-mono);" id="pass-invoice-no">--</span>
+                    </div>
+                    <div>
+                      <span class="bc-inv-field-lbl">Student Name</span>
+                      <span class="bc-inv-field-val" id="pass-name">--</span>
+                    </div>
+                    <div>
+                      <span class="bc-inv-field-lbl">Seat / Queue Allocation</span>
+                      <span class="bc-inv-field-val" id="pass-seat-alloc">--</span>
+                    </div>
+                    <div>
+                      <span class="bc-inv-field-lbl">Email</span>
+                      <span class="bc-inv-field-val" id="pass-email">--</span>
+                    </div>
+                    <div>
+                      <span class="bc-inv-field-lbl">WhatsApp Number</span>
+                      <span class="bc-inv-field-val" id="pass-phone">--</span>
+                    </div>
+                    <div style="grid-column: 1 / -1;">
+                      <span class="bc-inv-field-lbl">Bootcamp Date &amp; Timing</span>
+                      <span class="bc-inv-field-val" id="pass-datetime">--</span>
+                    </div>
+                    <div>
+                      <span class="bc-inv-field-lbl">Payment Reference</span>
+                      <span class="bc-inv-field-val" style="font-family: var(--font-mono);" id="pass-payment-id">--</span>
+                    </div>
+                    <div>
+                      <span class="bc-inv-field-lbl">Amount Paid</span>
+                      <span class="bc-inv-field-val" style="color: #10b981; font-size: 1.15rem;" id="pass-amount">--</span>
+                    </div>
+                  </div>
+
+                  <div style="padding: 1rem; background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); font-size: 0.82rem; color: #94a3b8;" id="pass-footer-note">
+                    Present your Student ID during studio check-in. Support &amp; queries: +91 6380404840.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Dispatch Controls & Print/WhatsApp Actions -->
+              <div class="bc-dispatch-card">
+                <h3 style="font-size: 1.2rem;">Automated Confirmations &amp; Actions</h3>
+
+                <div class="bc-dispatch-row">
+                  <span>Google Sheet Student Record</span>
+                  <span class="bc-dispatch-tag" id="disp-sheet-status">Synced</span>
+                </div>
+
+                <div class="bc-dispatch-row">
+                  <span>Confirmation Email &amp; Bill</span>
+                  <span class="bc-dispatch-tag" id="disp-email-status">Dispatched</span>
+                </div>
+
+                <div class="bc-dispatch-row">
+                  <span>WhatsApp Confirmation &amp; Pass</span>
+                  <span class="bc-dispatch-tag" id="disp-wa-status">Ready</span>
+                </div>
+
+                <button type="button" class="btn btn-primary" onclick="window.print()" style="width: 100%; padding: 0.9rem;">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+                  Download / Print Official Bill (PDF)
+                </button>
+
+                <a href="#" target="_blank" class="btn btn-whatsapp" id="btn-whatsapp-pass" style="width: 100%; padding: 0.9rem;">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                  Get Confirmation &amp; Bill on WhatsApp
+                </a>
+
+                <button type="button" class="btn btn-secondary" id="btn-new-registration" style="width: 100%; padding: 0.75rem; font-size: 0.85rem;">
+                  Register Another Participant
+                </button>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Corporate Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <div>
+          © 2025 - 2026 Skip Not Ad Studios. Digital Marketing Bootcamp • Chennai, Tamil Nadu.
+        </div>
+        <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+          <a href="/" class="footer-link">Main Agency Website</a>
+          <a href="https://wa.me/916380404840" target="_blank" class="footer-link">WhatsApp Support (+91 6380404840)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Pass / Bill Lookup Modal -->
+  <div class="bc-modal-backdrop" id="bc-lookup-modal">
+    <div class="bc-modal-card">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem;">
+        <h3 style="font-size: 1.25rem;">Find Your Student Pass &amp; Bill</h3>
+        <button type="button" id="btn-close-lookup" style="background: none; border: none; color: #94a3b8; font-size: 1.4rem; cursor: pointer;">&times;</button>
+      </div>
+      <form id="bc-lookup-form" style="display: flex; flex-direction: column; gap: 1rem;">
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label" for="lookup-query">Enter Student ID, Email, or Mobile Number:</label>
+          <input type="text" class="form-input" id="lookup-query" required placeholder="e.g. SNAS-BC-001 or karthik@gmail.com" />
+        </div>
+        <div id="lookup-result-box" style="display: none; padding: 1rem; background: var(--bg-secondary); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); font-size: 0.85rem;"></div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.85rem;">
+          Search Registration
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/bootcamp.js?v=1"></script>
+</body>
+</html>

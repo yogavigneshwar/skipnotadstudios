@@ -31,6 +31,12 @@ const server = http.createServer((req, res) => {
     reqPath = '/index.html';
   } else if (reqPath === '/staff' || reqPath === '/staff/') {
     reqPath = '/staff.html';
+  } else if (reqPath === '/bootcamp' || reqPath === '/bootcamp/') {
+    reqPath = '/bootcamp.html';
+  } else if (reqPath === '/crm' || reqPath === '/crm/') {
+    reqPath = '/crm.html';
+  } else if (reqPath === '/outbound' || reqPath === '/outbound/') {
+    reqPath = '/outbound.html';
   }
 
   let filePath = path.join(PUBLIC_DIR, reqPath);

@@ -132,3 +132,42 @@ CREATE TABLE IF NOT EXISTS snas_leads (
 ALTER TABLE snas_leads ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Allow public read/write to leads" ON snas_leads;
 CREATE POLICY "Allow public read/write to leads" ON snas_leads FOR ALL USING (true);
+
+-- =====================================================================
+-- 9. Digital Marketing Bootcamp Registrations & 20-Seat Queue Engine
+-- =====================================================================
+CREATE TABLE IF NOT EXISTS snas_bootcamp (
+  id VARCHAR(50) PRIMARY KEY,
+  student_id VARCHAR(50) UNIQUE NOT NULL,
+  name VARCHAR(150) NOT NULL,
+  email VARCHAR(150) NOT NULL,
+  phone VARCHAR(30) NOT NULL,
+  city VARCHAR(100),
+  role VARCHAR(100),
+  organization VARCHAR(150),
+  goal TEXT,
+  status VARCHAR(30) DEFAULT 'PENDING_PAYMENT', -- 'PENDING_PAYMENT' | 'CONFIRMED' | 'WAITLISTED'
+  seat_number INTEGER,
+  queue_position INTEGER,
+  batch_label VARCHAR(120),
+  batch_datetime VARCHAR(150),
+  amount_inr INTEGER DEFAULT 0,
+  invoice_no VARCHAR(60),
+  payment_id VARCHAR(100),
+  order_id VARCHAR(100),
+  payment_method VARCHAR(50),
+  utm_source VARCHAR(100),
+  utm_medium VARCHAR(100),
+  utm_campaign VARCHAR(150),
+  utm_content VARCHAR(150),
+  fbclid VARCHAR(200),
+  sheet_synced BOOLEAN DEFAULT FALSE,
+  email_sent BOOLEAN DEFAULT FALSE,
+  whatsapp_sent BOOLEAN DEFAULT FALSE,
+  created_at TIMESTAMPTZ DEFAULT NOW(),
+  updated_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+ALTER TABLE snas_bootcamp ENABLE ROW LEVEL SECURITY;
+DROP POLICY IF EXISTS "Allow public read/write to bootcamp" ON snas_bootcamp;
+CREATE POLICY "Allow public read/write to bootcamp" ON snas_bootcamp FOR ALL USING (true);

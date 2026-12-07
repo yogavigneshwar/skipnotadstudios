@@ -18,6 +18,14 @@
     {
       "source": "/crm",
       "destination": "/crm.html"
+    },
+    {
+      "source": "/bootcamp",
+      "destination": "/bootcamp.html"
+    },
+    {
+      "source": "/bootcamp/",
+      "destination": "/bootcamp.html"
     }
   ]
 }
